@@ -10,7 +10,7 @@
 ---
 
 ### 🚀 About Me
-- 💼 **Software Engineer @ TechInfini Solutions**, Indore — leading a team of 5 engineers
+- 💼 **Software Engineer @ tis **, Indore — leading a team of 5 engineers
 - 🤖 Building **AI calling agents** (inbound + outbound voice agents), GenAI apps and production Python backends
 - 🧠 Creator of **Kallo.ai** — agentic voice AI for business calls
 - 🎓 B.Tech CSE, Medi-Caps University (2024)
